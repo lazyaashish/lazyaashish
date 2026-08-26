@@ -1,16 +1,16 @@
 <!-- ================================================================= -->
 <!-- ⚡ ULTRA-CYBERPUNK GLOWING GITHUB PROFILE README FOR @lazyaashish ⚡ -->
-<!-- 🔥 CRAFTED WITH OBSIDIAN NEON AESTHETICS & HIGH-IMPACT ANIMATIONS  -->
+<!-- 🔥 CRAFTED WITH OBSIDIAN NEON AESTHETICS & ZERO-FAIL RESILIENCE     -->
 <!-- ================================================================= -->
 
 <div align="center">
 
   <!-- 🌟 Top Dynamic Animated Wave Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24,30&height=220&section=header&text=⚡%20LAZYAASHISH%20⚡&fontSize=48&fontAlignY=36&fontColor=00F0FF&desc=Full-Stack%20Architect%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Creative%20Technologist&descFontSize=17&descAlignY=58&descAlign=50&animation=twinkling" width="100%" alt="Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24,30&height=220&section=header&text=%E2%9A%A1%20LAZYAASHISH%20%E2%9A%A1&fontSize=46&fontAlignY=36&fontColor=00F0FF&desc=Full-Stack%20Architect%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Creative%20Technologist&descFontSize=17&descAlignY=58&descAlign=50&animation=twinkling" width="100%" alt="Header Banner"/>
 
   <!-- 💫 Multi-Line Cyberpunk Typing Header -->
   <a href="https://github.com/lazyaashish">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=800&color=00F0FF&background=0D111700&center=true&vCenter=true&multiline=true&width=780&height=75&lines=👋+Hey+World!+I'm+Aashish+(%40lazyaashish);🚀+Architecting+Autonomous+AI+Agents+%26+Hyper-Scale+Web+Platforms;⚡+Crafting+Mind-Blowing%2C+Performant+%26+Accessible+Digital+Experiences;🔥+Turning+Complex+Algorithmic+Problems+into+Elegant+Reality" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=700&lines=%F0%9F%91%8B%20Hey%2C%20I'm%20Aashish%20(%40lazyaashish)!;%F0%9F%9A%80%20Full-Stack%20Architect%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Autonomous%20Agents;%E2%9A%A1%20Obsessed%20with%20Speed%2C%20Precision%20%26%20Futuristic%20UI;%F0%9F%94%A5%20Turning%20Complex%20Algorithmic%20Challenges%20into%20Reality" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -66,11 +66,44 @@ Status: 🟢 Available for High-Impact Collaborations & Deep-Tech Ventures
 
 ---
 
+### 📊 ⌈ TELEMETRY & GITHUB METRICS ⌋
+
 <div align="center">
 
-### 🏆 ⌈ GITHUB ACHIEVEMENTS & TROPHY ROOM ⌋
-
-<img src="https://github-profile-trophy.vercel.app/?username=lazyaashish&theme=algolia&no-frame=false&no-bg=true&margin-w=4&margin-h=4&row=1&column=7" width="100%" alt="GitHub Trophies" />
+  <!-- Primary Analytics Row -->
+  <table border="0">
+    <tr>
+      <td width="50%">
+        <a href="https://github.com/lazyaashish">
+          <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lazyaashish&theme=tokyonight" width="100%" alt="Profile Details" />
+        </a>
+      </td>
+      <td width="50%">
+        <a href="https://github.com/lazyaashish">
+          <img src="https://streak-stats.demolab.com/?user=lazyaashish&theme=tokyonight&hide_border=true&border_radius=10&background=0D1117&ring=00F0FF&fire=FF007A&currStreakNum=00F0FF" width="100%" alt="Aashish's Streak Stats" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%">
+        <a href="https://github.com/lazyaashish">
+          <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lazyaashish&theme=tokyonight" width="100%" alt="Overall Stats" />
+        </a>
+      </td>
+      <td width="50%">
+        <a href="https://github.com/lazyaashish">
+          <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lazyaashish&theme=tokyonight" width="100%" alt="Repos Per Language" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <a href="https://github.com/lazyaashish">
+          <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=lazyaashish&theme=tokyonight&utcOffset=5.5" width="90%" alt="Productive Time" />
+        </a>
+      </td>
+    </tr>
+  </table>
 
 </div>
 
@@ -94,46 +127,6 @@ Status: 🟢 Available for High-Impact Collaborations & Deep-Tech Ventures
   <img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,nodejs,express,postgres,prisma,redis,docker,aws,git,github,tailwind,fastapi,graphql,vite,linux&perline=9&theme=dark" alt="Skill Icons" />
 </p>
 
-</div>
-
----
-
-### 📊 ⌈ TELEMETRY & GITHUB METRICS ⌋
-
-<div align="center">
-
-  <table border="0">
-    <tr>
-      <td width="50%">
-        <a href="https://github.com/lazyaashish">
-          <img src="https://github-readme-stats.vercel.app/api?username=lazyaashish&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=E2E8F0&icon_color=FF007A&include_all_commits=true&count_private=true" width="100%" alt="Aashish's GitHub Stats" />
-        </a>
-      </td>
-      <td width="50%">
-        <a href="https://github.com/lazyaashish">
-          <img src="https://streak-stats.demolab.com?user=lazyaashish&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117&ring=00F0FF&fire=FF007A&currStreakNum=00F0FF" width="100%" alt="Aashish's Streak Stats" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <a href="https://github.com/lazyaashish">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lazyaashish&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=E2E8F0" width="80%" alt="Top Languages" />
-        </a>
-      </td>
-    </tr>
-  </table>
-
-</div>
-
----
-
-### 📈 ⌈ REAL-TIME ACTIVITY RADAR // CONTRIBUTION DYNAMICS ⌋
-
-<div align="center">
-  <a href="https://github.com/lazyaashish">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=lazyaashish&bg_color=0D1117&color=00F0FF&line=FF007A&point=FFFFFF&area=true&hide_border=true&border_radius=12" width="100%" alt="Aashish's Activity Graph" />
-  </a>
 </div>
 
 ---
