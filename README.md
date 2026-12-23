@@ -47,20 +47,13 @@ I’m **Aashish Raj**, a full-stack engineer from India. I build **AI agents** t
   <sub>TypeScript · Express · Prisma</sub><br clear="left">
 </p>
 
-### <img src="./assets/mark.svg" width="25" alt=""> &nbsp; Skills
-
-- **Full-stack development** — Build React dashboards and test REST APIs.
-- **Applied AI** — Connect AI agents to tools and match résumés to job requirements.
-- **Embedded ML** — Run speech recognition offline on ESP32 boards.
-- **Route planning** — Rank transit options by walking distance, crowding, and step-free access.
-
 ### <img src="./assets/mark.svg" width="25" alt=""> &nbsp; My toolkit
 
-**Code** &nbsp; `TypeScript` `JavaScript` `Python` `C++` `Go` `Rust`<br>
-**AI & ML** &nbsp; `PyTorch` `TensorFlow` `Gemini`<br>
-**Web** &nbsp; `React` `Next.js` `Node.js` `Express` `FastAPI`<br>
-**Data** &nbsp; `PostgreSQL` `SQLite` `Prisma` `Redis`<br>
-**DevOps** &nbsp; `Git` `Docker` `AWS` `Linux`
+<picture><img src="./assets/toolkit/code.svg" width="20" alt=""></picture> **Code** &nbsp; `TypeScript` `JavaScript` `Python` `C++` `Go` `Rust`<br>
+<picture><img src="./assets/toolkit/ai.svg" width="20" alt=""></picture> **AI & ML** &nbsp; `PyTorch` `TensorFlow` `Gemini`<br>
+<picture><img src="./assets/toolkit/web.svg" width="20" alt=""></picture> **Web** &nbsp; `React` `Next.js` `Node.js` `Express` `FastAPI`<br>
+<picture><img src="./assets/toolkit/data.svg" width="20" alt=""></picture> **Data** &nbsp; `PostgreSQL` `SQLite` `Prisma` `Redis`<br>
+<picture><img src="./assets/toolkit/devops.svg" width="20" alt=""></picture> **DevOps** &nbsp; `Git` `Docker` `AWS` `Linux`
 
 <a href="https://github.com/lazyaashish?tab=repositories">
   <picture>

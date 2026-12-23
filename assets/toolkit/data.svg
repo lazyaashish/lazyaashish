@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="18" viewBox="-1 -1 22 18">
+  <style>
+    .pulse {animation: accent 6s ease-in-out -3s infinite}
+    @keyframes accent {
+      0%, 17%, 100% {stroke:#f65523;transform:translate(0,0)}
+      8% {stroke:#ffac63;transform:translateY(1.7px)}
+    }
+    @media (prefers-reduced-motion: reduce) { .pulse {animation:none} }
+  </style>
+  <g fill="none" stroke="#f65523" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="10" cy="4" rx="7" ry="2.75"/><path d="M3 4v8c0 3.7 14 3.7 14 0V4"/><path class="pulse" d="M3 8c0 3.7 14 3.7 14 0"/>
+  </g>
+</svg>
