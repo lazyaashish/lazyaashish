@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="132" viewBox="0 0 200 132" role="img" aria-label="Voice command waveform on a microcontroller">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#a93817" stop-opacity=".44"/>
+      <stop offset="1" stop-color="#32140f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="mesh" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 16V0H16" fill="none" stroke="#545764" stroke-width="1" opacity=".38"/>
+    </pattern>
+    <clipPath id="panel"><rect width="200" height="132" rx="10"/></clipPath>
+  </defs>
+  
+  <g clip-path="url(#panel)">
+    <rect width="200" height="132" fill="#080c13"/>
+    <rect width="200" height="132" fill="url(#mesh)"/>
+    <ellipse cx="101" cy="68" rx="106" ry="98" fill="url(#glow)"/>
+    <g fill="none" stroke-width="2" stroke="#93462f">
+      <path id="trace" d="M0 48H31L40 57H66M0 67H66M15 94H29L47 76H66M200 86H171L152 67H134M200 49H134M176 29H159L149 39H134M70 0V14L85 29V39M148 132L117 101V91"/>
+      <use href="#trace" stroke="#ff6b34" stroke-width="3" stroke-dasharray="9 99" class="pulse"/>
+      <path stroke="#d58054" stroke-width="3" d="M76 24v9m0 66v9M58 42h9m66 0h9M84 24v9m0 66v9M58 50h9m66 0h9M92 24v9m0 66v9M58 58h9m66 0h9M100 24v9m0 66v9M58 66h9m66 0h9M108 24v9m0 66v9M58 74h9m66 0h9M116 24v9m0 66v9M58 82h9m66 0h9M124 24v9m0 66v9M58 90h9m66 0h9"/>
+    </g>
+    <rect x="66" y="32" width="68" height="68" rx="7" stroke="#ffe3c3" stroke-width="3" fill="#191317"/>
+    <rect x="73" y="39" width="54" height="54" rx="4" fill="#090d12" stroke="#8d4228" stroke-width="1.5"/>
+    <g class="bars">
+      <rect x="78" y="61.5" width="4" height="9" rx="1.7" fill="#ff5926"/>
+      <rect x="83" y="56" width="4" height="20" rx="1.7" fill="#ff5926"/>
+      <rect x="88" y="49" width="4" height="34" rx="1.7" fill="#ff5926"/>
+      <rect x="93" y="58.5" width="4" height="15" rx="1.7" fill="#ff5926"/>
+      <rect x="98" y="45" width="4" height="42" rx="1.7" fill="#ffedcc"/>
+      <rect x="103" y="53.5" width="4" height="25" rx="1.7" fill="#ff5926"/>
+      <rect x="108" y="60.5" width="4" height="11" rx="1.7" fill="#ff5926"/>
+      <rect x="113" y="52" width="4" height="28" rx="1.7" fill="#ff5926"/>
+      <rect x="118" y="62" width="4" height="8" rx="1.7" fill="#ff5926"/>
+    </g>
+    <path fill="none" stroke="#ff622f" stroke-width="2" d="M13 25V13H26M174 119H187V107"/>
+    <path d="M13 115h14m4 0h4m4 0h4M158 16h17" fill="none" stroke="#f9d8bf" stroke-width="2" opacity=".75"/>
+    <rect x="180" y="14" width="6" height="4" fill="#ff5524"/>
+  </g>
+  <rect x=".75" y=".75" width="198.5" height="130.5" rx="9.5" stroke="#503028" stroke-width="1.5" fill="none"/>
+</svg>

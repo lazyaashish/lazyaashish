@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="132" viewBox="0 0 200 132" role="img" aria-label="A resume scan and a match check">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#a93817" stop-opacity=".44"/>
+      <stop offset="1" stop-color="#32140f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="mesh" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 16V0H16" fill="none" stroke="#545764" stroke-width="1" opacity=".38"/>
+    </pattern>
+    <clipPath id="panel"><rect width="200" height="132" rx="10"/></clipPath>
+  </defs>
+  
+  <g clip-path="url(#panel)">
+    <rect width="200" height="132" fill="#080c13"/>
+    <rect width="200" height="132" fill="url(#mesh)"/>
+    <ellipse cx="101" cy="68" rx="106" ry="98" fill="url(#glow)"/>
+    <g fill="none" stroke-width="2">
+      <g stroke="#ac4925">
+        <circle cx="100" cy="66" r="54" stroke-dasharray="78 9 19 8"/>
+        <circle cx="100" cy="66" r="62" stroke-dasharray="2 6"/>
+        <path d="M13 67h31M154 67h33M25 61v12M173 61v12"/>
+      </g>
+      <path fill="#0e1018" stroke="#ffe3c3" stroke-width="3" stroke-linejoin="round" d="M68 106V25H111L131 45V106Z M111 25V45H131"/>
+      <circle cx="86" cy="46" r="6" fill="#ff5a26" stroke="none"/>
+      <path d="M76 60Q86 43 96 60Z" fill="#ff5a26"/>
+      <path d="M79 70h40m-40 10h28m-28 10h32M102 56h17" stroke="#ffe2bd" stroke-width="3"/>
+      <g class="scanner">
+        <path stroke="#ff3e11" stroke-width="13" opacity=".24" d="M52 66h92"/>
+        <path stroke="#ff6329" stroke-width="3.5" d="M49 66h97"/>
+      </g>
+      <circle cx="134" cy="89" r="19" fill="#ff5425" stroke="#180f10" stroke-width="3"/>
+      <path d="m125 89 6 6 12-13" class="match" stroke="#fff2d6" stroke-width="4" stroke-linecap="round" stroke-dasharray="27"/>
+    </g>
+    <path fill="none" stroke="#ff622f" stroke-width="2" d="M13 25V13H26M174 119H187V107"/>
+    <path d="M13 115h14m4 0h4m4 0h4M158 16h17" fill="none" stroke="#f9d8bf" stroke-width="2" opacity=".75"/>
+    <rect x="180" y="14" width="6" height="4" fill="#ff5524"/>
+  </g>
+  <rect x=".75" y=".75" width="198.5" height="130.5" rx="9.5" stroke="#503028" stroke-width="1.5" fill="none"/>
+</svg>

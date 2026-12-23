@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="92" viewBox="0 0 900 92" aria-label="Browse all repositories" role="img">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#070a10"/><stop offset=".56" stop-color="#11141e"/><stop offset="1" stop-color="#b23513"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes route { to { stroke-dashoffset:-364 } }
+    .trail { animation:route 3.3s linear infinite }
+    .link {transform-origin:450px 46px}
+    @media (max-width:570px){ .link {transform:scale(1.48)} }
+    @media (prefers-reduced-motion:reduce) { .trail {animation:none} }
+  </style>
+  <rect width="900" height="92" fill="url(#sky)"/>
+  <path fill="#06090e" d="M0 88V63h14V88ZM16 88V56h12V88ZM20 56v-24h2v36h-2ZM30 88V54h11V88ZM43 88V35h11V88ZM55 88V53h22V88ZM59 53v-8h2v36h-2ZM80 88V70h24V88ZM107 88V45h8V88ZM118 88V49h15V88ZM135 88V53h15V88ZM139 53v-28h2v36h-2ZM151 88V53h14V88ZM167 88V64h18V88ZM186 88V68h20V88ZM208 88V54h7V88ZM215 88V57h25V88ZM240 88V52h11V88ZM254 88V54h8V88ZM262 88V73h10V88ZM272 88V63h22V88ZM294 88V64h21V88ZM298 64v-15h2v36h-2ZM315 88V69h22V88ZM337 88V71h11V88ZM350 88V70h15V88ZM368 88V69h20V88ZM388 88V73h10V88ZM401 88V76h7V88ZM408 88V78h18V88ZM426 88V81h23V88ZM452 88V82h16V88ZM470 88V81h25V88ZM498 88V77h22V88ZM521 88V75h11V88ZM525 75v-26h2v36h-2ZM534 88V75h15V88ZM551 88V66h18V88ZM571 88V65h10V88ZM575 65v-14h2v36h-2ZM581 88V70h22V88ZM603 88V73h19V88ZM607 73v-26h2v36h-2ZM625 88V52h11V88ZM629 52v-8h2v36h-2ZM636 88V55h19V88ZM658 88V67h18V88ZM678 88V50h15V88ZM694 88V52h8V88ZM698 52v-16h2v36h-2ZM705 88V65h11V88ZM709 65v-32h2v36h-2ZM718 88V57h23V88ZM722 57v-32h2v36h-2ZM741 88V68h21V88ZM763 88V50h24V88ZM767 50v-29h2v36h-2ZM790 88V63h11V88ZM804 88V49h15V88ZM808 49v-13h2v36h-2ZM819 88V63h13V88ZM823 63v-13h2v36h-2ZM835 88V50h14V88ZM839 50v-20h2v36h-2ZM852 88V66h25V88ZM856 66v-23h2v36h-2ZM877 88V63h10V88ZM881 63v-31h2v36h-2ZM888 88V40h11V88ZM0 85h900v7H0Z"/>
+  <g stroke="#fe5525" fill="none" stroke-width="2">
+    <path d="M0 29h92l31 31h106l14-14h414l14 14h106l31-31h92" opacity=".55"/>
+    <path d="M0 29h92l31 31h106l14-14h414l14 14h106l31-31h92" class="trail" stroke-dasharray="42 322" stroke-width="3"/>
+    <path d="M0 37h88l31 31h118l14-14h398l14 14h118l31-31h88" opacity=".45"/>
+    <g fill="#ffc5a0"><circle cx="92" cy="29" r="3"/><circle cx="229" cy="60" r="3"/><circle cx="671" cy="60" r="3"/><circle cx="808" cy="29" r="3"/></g>
+  </g>
+  <g class="link">
+    <path d="M307 21H607L593 71H293Z" fill="#ff5a27"/>
+    <path d="M284 21h6l-14 50h-6Zm12 0h6l-14 50h-6Zm316 0h6l-14 50h-6Zm12 0h6l-14 50h-6Z" fill="#ff5a27"/>
+    <text x="435" y="53" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="19" text-anchor="middle" letter-spacing=".6" fill="#090b11">BROWSE REPOSITORIES</text>
+    <path d="m557 53 14-14m-13 0h13v13" fill="none" stroke="#090b11" stroke-width="3.1"/>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="132" viewBox="0 0 200 132" role="img" aria-label="Campus buildings connected by a moving signal">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#a93817" stop-opacity=".44"/>
+      <stop offset="1" stop-color="#32140f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="mesh" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 16V0H16" fill="none" stroke="#545764" stroke-width="1" opacity=".38"/>
+    </pattern>
+    <clipPath id="panel"><rect width="200" height="132" rx="10"/></clipPath>
+  </defs>
+  <style>
+    @keyframes transmit {to {stroke-dashoffset:-142}}
+    .wire {animation:transmit 3s linear infinite}
+    @keyframes radio {0%,100%{opacity:.18} 50%{opacity:1}}
+    .radio {animation:radio 2.2s ease-in-out infinite}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <g clip-path="url(#panel)">
+    <rect width="200" height="132" fill="#080c13"/>
+    <rect width="200" height="132" fill="url(#mesh)"/>
+    <ellipse cx="101" cy="68" rx="106" ry="98" fill="url(#glow)"/>
+    <circle cx="101" cy="73" r="46" fill="#ff4f1c"/>
+    <path d="M50 75h102M49 81h101M53 88h98M55 97h95" stroke="#69231a" fill="none" stroke-width="2"/>
+    <g fill="#17141b" stroke="#b65b38" stroke-width="2">
+      <path d="M10 105V82H24V66H52V91H66V106M133 105V80H151V61H177V89H189V105"/>
+      <path d="M36 66V49M163 61V40"/>
+      <path d="M19 72H60M144 70H180M16 90H66M135 88H184" stroke-dasharray="4 5"/>
+    </g>
+    <path d="M8 107h184" stroke="#ef8b57" stroke-width="2"/>
+    <path d="M100 51V23H118L113 29L118 34H100" fill="#18151b" stroke="#ffebd0" stroke-width="2"/>
+    <g stroke="#ffe9ca" fill="#0a0d14" stroke-width="3" stroke-linejoin="round">
+      <path d="M59 70L100 48L141 70Z"/>
+      <path d="M66 71V100H134V71ZM58 106V100H142V106Z"/>
+      <path d="M80 71V100M93 71V100M107 71V100M120 71V100"/>
+    </g>
+    <circle cx="100" cy="61" r="3.5" fill="#ff6430"/>
+    <g fill="none" stroke-width="2.4" stroke="#ff6734">
+      <path d="M36 49L66 18H131L163 40" stroke="#ff682b" opacity=".39"/>
+      <path d="M36 49L66 18H131L163 40" class="wire" stroke-dasharray="15 127"/>
+      <g class="radio"><circle cx="36" cy="49" r="9"/><circle cx="163" cy="40" r="9"/></g>
+      <circle cx="36" cy="49" r="3" fill="#ffedcf"/><circle cx="163" cy="40" r="3" fill="#ffedcf"/>
+    </g>
+    <path fill="none" stroke="#ff622f" stroke-width="2" d="M13 25V13H26M174 119H187V107"/>
+    <path d="M13 115h14m4 0h4m4 0h4M158 16h17" fill="none" stroke="#f9d8bf" stroke-width="2" opacity=".75"/>
+    <rect x="180" y="14" width="6" height="4" fill="#ff5524"/>
+  </g>
+  <rect x=".75" y=".75" width="198.5" height="130.5" rx="9.5" stroke="#503028" stroke-width="1.5" fill="none"/>
+</svg>
