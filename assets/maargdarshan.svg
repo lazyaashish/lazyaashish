@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="132" viewBox="0 0 200 132" role="img" aria-label="A bus following a route between two stops">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#a93817" stop-opacity=".44"/>
+      <stop offset="1" stop-color="#32140f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="mesh" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 16V0H16" fill="none" stroke="#545764" stroke-width="1" opacity=".38"/>
+    </pattern>
+    <clipPath id="panel"><rect width="200" height="132" rx="10"/></clipPath>
+  </defs>
+  <style>
+    @keyframes travel {to {stroke-dashoffset:-100}}
+    @keyframes arrive {0%,100%{opacity:.20}50%{opacity:1}}
+    .trail {animation:travel 3.2s linear infinite}
+    .arrival {animation:arrive 1.6s ease-in-out infinite}
+    @media (prefers-reduced-motion: reduce) { * {animation:none !important} }
+  </style>
+  <g clip-path="url(#panel)">
+    <rect width="200" height="132" fill="#080c13"/>
+    <rect width="200" height="132" fill="url(#mesh)"/>
+    <ellipse cx="101" cy="68" rx="106" ry="98" fill="url(#glow)"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#623529" stroke-width="2" d="M-6 65H37L68 34V5M32 3V31L65 64H144L179 99H210M0 86H54L70 102V136M144 0V24L189 69H208M134 135V107L156 85H204M153 134V118L181 90"/>
+      <path stroke="#ff5b27" stroke-width="6" d="M27 94V58Q27 48 37 48H51Q60 48 60 57V83Q60 94 70 94H136Q146 94 146 84V73Q146 63 156 63H174V45"/>
+      <path class="trail" pathLength="100" stroke="#fff0ce" stroke-width="4" stroke-dasharray="9 91" d="M27 94V58Q27 48 37 48H51Q60 48 60 57V83Q60 94 70 94H136Q146 94 146 84V73Q146 63 156 63H174V45"/>
+      <circle cx="27" cy="94" r="8" stroke="#ffecd0" stroke-width="3" fill="#14121a"/>
+      <circle cx="27" cy="94" r="3" fill="#ff5b27"/>
+      <circle class="arrival" cx="174" cy="39" r="18" stroke="#ff6131" stroke-width="2"/>
+      <path fill="#ff5b27" d="M174 59Q161 47 161 39a13 13 0 1 1 26 0Q187 47 174 59Z"/>
+      <circle cx="174" cy="39" r="5" fill="#fff1d6"/>
+      <g stroke="#ffe5bb" stroke-width="3">
+        <rect x="76" y="27" width="50" height="53" rx="9" fill="#18131a"/>
+        <path d="M82 80v5h7v-5m24 0v5h7v-5M94 34h14"/>
+      </g>
+      <rect x="81" y="40" width="40" height="21" rx="3" fill="#ff6029"/>
+      <path stroke="#201520" stroke-width="3" d="M101 40V61M70 43v10m62-10v10"/>
+      <path stroke="#ffe6c7" stroke-width="4" d="M83 70h5m26 0h5"/>
+      <path stroke="#ff6535" stroke-width="2" d="M96 69h10m-10 4h10"/>
+    </g>
+    <path fill="none" stroke="#ff622f" stroke-width="2" d="M13 25V13H26M174 119H187V107"/>
+    <path d="M13 115h14m4 0h4m4 0h4M158 16h17" fill="none" stroke="#f9d8bf" stroke-width="2" opacity=".75"/>
+    <rect x="180" y="14" width="6" height="4" fill="#ff5524"/>
+  </g>
+  <rect x=".75" y=".75" width="198.5" height="130.5" rx="9.5" stroke="#503028" stroke-width="1.5" fill="none"/>
+</svg>

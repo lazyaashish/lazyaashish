@@ -36,23 +36,31 @@ I’m **Aashish Raj**, a full-stack engineer from India. I build **AI agents** t
 </p>
 
 <p>
-  <a href="https://github.com/lazyaashish/CampusVerse">
+  <a href="https://github.com/lazyaashish/margdarshan">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/campus-still.svg">
-      <img align="left" width="126" src="./assets/campus.svg" alt="CampusVerse repository">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/maargdarshan-still.svg">
+      <img align="left" width="126" src="./assets/maargdarshan.svg" alt="Maargdarshan repository">
     </picture>
   </a>
-  <strong><a href="https://github.com/lazyaashish/CampusVerse">CampusVerse ↗</a></strong><br>
-  Explore campus events, clubs, and notices.<br>
-  <sub>JavaScript · Node.js · Express</sub><br clear="left">
+  <strong><a href="https://github.com/lazyaashish/margdarshan">Maargdarshan ↗</a></strong><br>
+  Find bus routes with step-free boarding and less crowding.<br>
+  <sub>TypeScript · Express · Prisma</sub><br clear="left">
 </p>
+
+### <img src="./assets/mark.svg" width="25" alt=""> &nbsp; Skills
+
+- **Full-stack development** — Build React dashboards and test REST APIs.
+- **Applied AI** — Connect AI agents to tools and match résumés to job requirements.
+- **Embedded ML** — Run speech recognition offline on ESP32 boards.
+- **Route planning** — Rank transit options by walking distance, crowding, and step-free access.
 
 ### <img src="./assets/mark.svg" width="25" alt=""> &nbsp; My toolkit
 
-**Code** &nbsp; `TypeScript` `Python` `C++` `Go` `Rust`<br>
+**Code** &nbsp; `TypeScript` `JavaScript` `Python` `C++` `Go` `Rust`<br>
 **AI & ML** &nbsp; `PyTorch` `TensorFlow` `Gemini`<br>
-**Web** &nbsp; `React` `Next.js` `Node.js` `FastAPI`<br>
-**Infra** &nbsp; `PostgreSQL` `Redis` `Docker` `AWS`
+**Web** &nbsp; `React` `Next.js` `Node.js` `Express` `FastAPI`<br>
+**Data** &nbsp; `PostgreSQL` `SQLite` `Prisma` `Redis`<br>
+**DevOps** &nbsp; `Git` `Docker` `AWS` `Linux`
 
 <a href="https://github.com/lazyaashish?tab=repositories">
   <picture>
