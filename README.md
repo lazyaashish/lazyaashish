@@ -20,7 +20,7 @@ I’m **Aashish Raj**, a full-stack engineer from India. I build **AI agents** t
   </a>
   <strong><a href="https://github.com/lazyaashish/tinyml-voice-command">TinyML Voice ↗</a></strong><br>
   An ESP32 recognizes “go” and “stop” offline.<br>
-  <sub>C++ · Python · <a href="https://github.com/lazyaashish/esp32-keyword-dashboard">Dashboard ↗</a></sub>
+  <sub>C++ · Python · <a href="https://github.com/lazyaashish/esp32-keyword-dashboard">Dashboard ↗</a></sub><br clear="left">
 </p>
 
 <p>
@@ -32,7 +32,7 @@ I’m **Aashish Raj**, a full-stack engineer from India. I build **AI agents** t
   </a>
   <strong><a href="https://github.com/lazyaashish/Recruit-IQ">RecruitIQ ↗</a></strong><br>
   Match a résumé to a job and spot skill gaps.<br>
-  <sub>React · TypeScript · FastAPI</sub>
+  <sub>React · TypeScript · FastAPI</sub><br clear="left">
 </p>
 
 <p>
@@ -44,7 +44,7 @@ I’m **Aashish Raj**, a full-stack engineer from India. I build **AI agents** t
   </a>
   <strong><a href="https://github.com/lazyaashish/CampusVerse">CampusVerse ↗</a></strong><br>
   Explore campus events, clubs, and notices.<br>
-  <sub>JavaScript · Node.js · Express</sub>
+  <sub>JavaScript · Node.js · Express</sub><br clear="left">
 </p>
 
 ### <img src="./assets/mark.svg" width="25" alt=""> &nbsp; My toolkit
