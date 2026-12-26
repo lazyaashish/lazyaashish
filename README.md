@@ -31,7 +31,7 @@ I’m **Aashish Raj**, a full-stack engineer from India. I build **AI agents** t
     </picture>
   </a>
   <strong><a href="https://github.com/lazyaashish/Recruit-IQ">RecruitIQ ↗</a></strong><br>
-  Match a résumé to a job and spot skill gaps.<br>
+  Match a resume to a job and spot skill gaps.<br>
   <sub>React · TypeScript · FastAPI</sub><br clear="left">
 </p>
 
